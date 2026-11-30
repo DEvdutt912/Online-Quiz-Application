@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizQuest | Online Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">Quiz<span>Quest</span></div>
+        <div class="tag">Test your knowledge</div>
+    </header>
+
+    <main>
+        <section class="intro">
+            <div class="eyebrow">Quick Knowledge Check</div>
+            <h1>Online Quiz Application</h1>
+            <p>Answer all five questions and see your score instantly.</p>
+        </section>
+
+        <section class="quiz-card" id="quizCard">
+            <div class="topline">
+                <span>Computer Fundamentals</span>
+                <span id="answeredCount">0 of 5 answered</span>
+            </div>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <form id="quizForm">
+                <div id="questionsContainer"></div>
+                <div class="actions">
+                    <span>Choose one answer for each question.</span>
+                    <button type="submit" class="primary">Submit Quiz</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="result-card hidden" id="resultCard" aria-live="polite">
+            <div class="eyebrow">Quiz Completed</div>
+            <h2 id="resultHeading">Your Result</h2>
+            <div class="score-circle" id="scoreCircle">0/5</div>
+            <p id="resultMessage"></p>
+            <div class="review" id="review"></div>
+            <button class="primary" id="restartButton" type="button">Restart Quiz</button>
+        </section>
+    </main>
+
+    <footer>Made with HTML, CSS and JavaScript</footer>
+    <script src="script.js"></script>
+</body>
+</html>
